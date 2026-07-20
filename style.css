@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    min-height: 65vh;
+    min-width: 35vw;
+    border-radius: 5%;
+    padding: 1rem;
+    text-align: center;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.info {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+b {
+    color: red;
+}
+
+#guess{
+    outline: none;
+    border: 2px solid #ccc ;
+    height: 2rem;
+    width: 25vw;
+    padding-left: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#checkBtn{
+    background: #4CAF50;
+    outline: none;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    height: 2rem;
+    width: 8rem;
+    cursor: pointer;
+}
+
+#resetBtn{
+    background: #f33607;
+    outline: none;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    height: 2rem;
+    width: 8rem;
+    cursor: pointer;
+}
+
+.result{
+    margin: 1rem 0 1rem 0;
+    border: 1px solid rgb(47, 255, 99);
+    border-radius: 0.5rem;
+    background: rgba(0, 128, 0, 0.053);
+    height: 2.5rem;
+    padding-top: 1.3rem;
+    font-weight: bolder;
+}
+
+.scoreBoard{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.countGuess , .score{
+    width: 8rem;
+    font-weight: bold;
+}
+
+.countGuess{
+    color: rgb(125, 28, 125);
+}
+
+.score{
+    color: orange;
+}
+
+.scoreBasis{
+    background: rgba(0, 0, 255, 0.056);
+    height: 2rem;
+    border: 1px solid rgba(0, 0, 255, 0.201);
+    border-radius: 0.5rem;
+    padding-top: 0.6rem;
+}
+

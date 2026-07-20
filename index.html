@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2 class="heading">🎯 Guess The Perfect Number</h2>
+
+        <div class="info">I have selected a number between <b>1 - 100</b></div>
+
+        <input id="guess" type="number" placeholder="Enter your guess"><br>
+
+        <div class="btn">
+            <button id="checkBtn">Check Guess</button>
+
+            <button id="resetBtn" >Reset</button>
+        </div>
+
+        <div class="result">Strart Guessing...</div>
+
+        <hr><br>
+
+        <div class="scoreBoard">
+            <div class="countGuess">
+                <p>🧮 Guesses:</p>
+                <p id="countGuess">0</p>
+            </div>
+            <div class="score">
+                <p>🏆 Score:</p>
+                <p id="score">100</p>
+            </div>
+        </div>
+
+        <div class="scoreBasis">Score = 100 - Number of Guesses</div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
